@@ -1,0 +1,19 @@
+{
+  "scene": "lantern_concourse",
+  "width": 160,
+  "height": 100,
+  "depth": 7,
+  "estimator": "power-sampled light + BSDF MIS",
+  "half_spp": 384,
+  "combined_spp": 768,
+  "seed_a": 8407,
+  "seed_b": 9719,
+  "linear_rgb_split_rmse": 0.02505098760375789,
+  "linear_rgb_reference_noise_estimate": 0.012525493801878946,
+  "rms_linear_rgb_reference": 2.1204721588803888,
+  "linear_noise_fraction_of_rms_signal": 0.005906936221455705,
+  "display_rgb_split_rmse": 0.03403542798345528,
+  "display_rgb_reference_noise_approx": 0.01701771399172764,
+  "seconds_a": 44.2781338,
+  "seconds_b": 62.63516906
+}

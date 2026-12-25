@@ -1,0 +1,29 @@
+{
+  "scene": "lens_atelier",
+  "width": 160,
+  "height": 100,
+  "depth": 7,
+  "estimator": "power-sampled light + BSDF MIS",
+  "half_spp": 1024,
+  "combined_spp": 2048,
+  "seed_a": 8407,
+  "seed_b": 9719,
+  "linear_rgb_split_rmse": 0.032077595407843,
+  "linear_rgb_reference_noise_estimate": 0.0160387977039215,
+  "rms_linear_rgb_reference": 0.14999480833022363,
+  "linear_noise_fraction_of_rms_signal": 0.10692901896051636,
+  "display_rgb_split_rmse": 0.022584534219773952,
+  "display_rgb_reference_noise_approx": 0.011292267109886976,
+  "roi_top_left_inclusive_bottom_right_exclusive": [
+    76,
+    70,
+    93,
+    80
+  ],
+  "roi_linear_split_rmse": 0.27503262897012665,
+  "roi_linear_reference_noise_estimate": 0.13751631448506332,
+  "roi_display_split_rmse": 0.09148053557396799,
+  "roi_display_reference_noise_approx": 0.04574026778698399,
+  "seconds_a": 30.83549703,
+  "seconds_b": 29.07592299
+}

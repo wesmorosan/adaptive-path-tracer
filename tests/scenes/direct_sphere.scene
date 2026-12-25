@@ -1,0 +1,7 @@
+# Analytic regression: diffuse receiver centered below a single spherical emitter.
+camera 0 0.4 1 0 0 0 40
+sky 0 0 0
+mat diffuse diffuse 0.8 0.8 0.8
+mat lamp emit 4 4 4
+box diffuse -5 -0.2 -5 5 0 5
+sphere lamp 0 2 0 0.5

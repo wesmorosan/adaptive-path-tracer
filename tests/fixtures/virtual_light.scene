@@ -1,0 +1,9 @@
+# The x=0 mirror maps the rectangular emitter to a virtual lamp centered at (-1,2,0).
+camera 1 1 4 1 0 0 35
+sky 0 0 0
+mat ground diffuse 0.8 0.8 0.8
+mat silver mirror 1 1 1
+mat lamp emit 20 20 20
+quad ground 0 0 2 4 0 0 0 0 -4
+quad silver 0 0 -2 0 3 0 0 0 4
+quad lamp 0.7 2 -0.3 0.6 0 0 0 0 0.6

@@ -1,0 +1,19 @@
+{
+  "scene": "nvidia_arcade",
+  "width": 160,
+  "height": 100,
+  "depth": 7,
+  "estimator": "power-sampled light + BSDF MIS",
+  "half_spp": 384,
+  "combined_spp": 768,
+  "seed_a": 8407,
+  "seed_b": 9719,
+  "linear_rgb_split_rmse": 0.016516798012250866,
+  "linear_rgb_reference_noise_estimate": 0.008258399006125433,
+  "rms_linear_rgb_reference": 0.1915649520051271,
+  "linear_noise_fraction_of_rms_signal": 0.04311017709494377,
+  "display_rgb_split_rmse": 0.01555911235024689,
+  "display_rgb_reference_noise_approx": 0.007779556175123445,
+  "seconds_a": 12.46772793,
+  "seconds_b": 24.40970804
+}

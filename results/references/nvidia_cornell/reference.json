@@ -1,0 +1,19 @@
+{
+  "scene": "nvidia_cornell",
+  "width": 160,
+  "height": 100,
+  "depth": 7,
+  "estimator": "power-sampled light + BSDF MIS",
+  "half_spp": 384,
+  "combined_spp": 768,
+  "seed_a": 8407,
+  "seed_b": 9719,
+  "linear_rgb_split_rmse": 0.005259663333348742,
+  "linear_rgb_reference_noise_estimate": 0.002629831666674371,
+  "rms_linear_rgb_reference": 0.9084399955085503,
+  "linear_noise_fraction_of_rms_signal": 0.002894887587156679,
+  "display_rgb_split_rmse": 0.011649998357392898,
+  "display_rgb_reference_noise_approx": 0.005824999178696449,
+  "seconds_a": 11.47517448,
+  "seconds_b": 8.02210587
+}

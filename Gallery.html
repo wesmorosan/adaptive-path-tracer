@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f0"><title>Adaptive Transport Lab</title>
+  <link rel="stylesheet" href="view/lab.css">
+  <script defer src="results/gallery-data.js"></script><script defer src="view/lab.js"></script>
+</head>
+<body>
+  <header class="top"><a class="brand" href="#gallery" aria-label="Adaptive Transport Lab gallery"><span class="mark" aria-hidden="true"></span><span>Adaptive Transport Lab</span></a>
+    <nav aria-label="Workspace"><button id="nav-gallery" aria-current="page">Gallery</button><button id="nav-render">Render</button></nav>
+  </header>
+  <main>
+    <section id="gallery-page"><div class="gallery-layout">
+      <aside class="scene-panel"><h2>Scenes</h2><div id="scene-list"></div></aside>
+      <article class="inspect"><div class="scene-header"><div><div class="eyebrow" id="scene-meta"></div><h1 id="scene-title">Render gallery</h1></div><button id="scene-render" class="subtle">Render this scene <span aria-hidden="true">↗</span></button></div>
+        <p id="scene-description" class="lead"></p>
+        <div class="image-shell"><div class="view-bar" id="gallery-tabs" role="group" aria-label="Image view"></div>
+          <div class="stage" id="gallery-stage"><div class="frame" id="gallery-frame"><img id="image-main" alt="" decoding="async"><img id="image-overlay" class="overlay hide" alt="" decoding="async"><div id="split-line" class="split-line hide"><span>↔</span></div><div id="split-labels" class="split-labels hide"><span>MIS baseline</span><span>Adaptive</span></div><input id="split" type="range" min="0" max="100" value="50" aria-label="Baseline versus adaptive split position" class="split-input hide"></div><p id="empty-gallery" hidden>Render a scene to inspect its image and routing map.</p></div>
+          <div class="caption"><span id="gallery-caption"></span><a id="open-image" target="_blank" rel="noopener">Open image ↗</a></div>
+        </div><div id="gallery-legend" class="legend" hidden></div><p id="gallery-inspector" class="inspector" aria-live="polite" hidden></p>
+      </article>
+    </div></section>
+    <section id="render-page" hidden><div class="render-layout"><aside class="settings"><h1>Render</h1><p class="lead">Trace a new image on your CPU.</p>
+        <form id="settings-form"><label>Scene<select id="setting-scene"></select></label><label>Method<select id="setting-mode">
+        <option value="adaptive">Adaptive transport</option><option value="mis">MIS path tracing</option><option value="pt">BSDF path tracing</option><option value="ris">Local reservoir sampling</option><option value="spatial">Spatial reservoir reuse</option><option value="hybrid">Fixed hybrid</option></select></label>
+        <label>Resolution<select id="setting-size"><option value="256x160">256 × 160</option><option value="480x300" selected>480 × 300</option><option value="768x480">768 × 480</option><option value="1280x800">1280 × 800</option><option value="1920x1080">1920 × 1080</option></select></label>
+        <label>Target samples per pixel<input type="number" id="setting-spp" min="1" max="8192" value="32" required></label>
+        <label id="denoise-option" class="checkbox" hidden><input type="checkbox" id="setting-denoise"> Denoise final image <small>Intel OIDN</small></label>
+        <details><summary>More settings</summary><div class="details-fields"><label>Path depth<input type="number" id="setting-depth" min="1" max="32" value="8" required></label><label>Seed<input type="number" id="setting-seed" min="0" max="2147483647" value="42" required></label><label>CPU threads<input type="number" id="setting-threads" min="1" max="128" value="4" required></label><label>Time cap in seconds <small>0 = off</small><input type="number" id="setting-seconds" min="0" max="86400" value="0" required></label></div></details>
+        <button id="submit-job" class="primary" type="submit">Start render <span aria-hidden="true">→</span></button><button id="cancel-job" type="button" class="secondary" hidden>Cancel render</button></form></aside>
+      <article class="live-output"><div class="render-heading"><h2>Render output</h2><span id="job-state" role="status">Ready</span></div>
+        <div id="job-progress" hidden><progress id="progress" max="1" value="0"></progress><span id="progress-text"></span></div>
+        <p id="job-message" class="job-message" aria-live="polite"></p>
+        <div id="result-area" hidden><div class="image-shell"><div class="view-bar" id="result-tabs" role="group" aria-label="Render output view"></div><div class="stage"><img id="result-image" alt="Render result"></div></div><div id="result-legend" class="legend" hidden></div><p id="result-inspector" class="inspector" aria-live="polite" hidden></p><div id="download-links" class="downloads"></div><p id="save-location" class="saved"></p></div>
+        <div id="live-preview" class="image-shell" hidden><div class="stage"><img id="live-image" alt="Progressive image from the running render"></div></div>
+        <div id="render-placeholder"><span class="film-icon" aria-hidden="true"></span><p id="placeholder-text">Choose a scene and start a render.</p></div>
+      </article></div></section>
+  </main>
+</body></html>

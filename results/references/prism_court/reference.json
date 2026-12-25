@@ -1,0 +1,29 @@
+{
+  "scene": "prism_court",
+  "width": 160,
+  "height": 100,
+  "depth": 7,
+  "estimator": "power-sampled light + BSDF MIS",
+  "half_spp": 1024,
+  "combined_spp": 2048,
+  "seed_a": 8407,
+  "seed_b": 9719,
+  "linear_rgb_split_rmse": 0.02211245056388907,
+  "linear_rgb_reference_noise_estimate": 0.011056225281944535,
+  "rms_linear_rgb_reference": 1.0964607122480652,
+  "linear_noise_fraction_of_rms_signal": 0.01008355808688853,
+  "display_rgb_split_rmse": 0.019489102352731158,
+  "display_rgb_reference_noise_approx": 0.009744551176365579,
+  "roi_top_left_inclusive_bottom_right_exclusive": [
+    53,
+    60,
+    65,
+    65
+  ],
+  "roi_linear_split_rmse": 0.2867652879087356,
+  "roi_linear_reference_noise_estimate": 0.1433826439543678,
+  "roi_display_split_rmse": 0.10439224395431576,
+  "roi_display_reference_noise_approx": 0.05219612197715788,
+  "seconds_a": 36.39126955,
+  "seconds_b": 34.56483523
+}

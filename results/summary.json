@@ -1,0 +1,987 @@
+{
+  "configuration": {
+    "width": 160,
+    "height": 100,
+    "depth": 7,
+    "threads": 2,
+    "seconds": 2.5,
+    "sample_cap": 2000000,
+    "tile": 16,
+    "direct_pilot": 6,
+    "candidates": 8,
+    "photons_per_batch": 32000,
+    "photon_every": 12,
+    "adaptive_pixel_allocation": 1,
+    "radius": "camera auto",
+    "seeds": [
+      41,
+      73,
+      109
+    ],
+    "fixed_binary_sha256": "78b924ed3a418aa7d2619a3c26ee9b4ad53c5bc150fc1f98acc50688a7b384e0",
+    "logical_cpu_affinity": [
+      0,
+      1
+    ],
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "include_pt": false,
+    "plan": [
+      [
+        "lens_atelier",
+        41,
+        "spatial"
+      ],
+      [
+        "lens_atelier",
+        41,
+        "mis"
+      ],
+      [
+        "lens_atelier",
+        41,
+        "ris"
+      ],
+      [
+        "lens_atelier",
+        41,
+        "hybrid"
+      ],
+      [
+        "lens_atelier",
+        41,
+        "adaptive"
+      ],
+      [
+        "prism_court",
+        41,
+        "ris"
+      ],
+      [
+        "prism_court",
+        41,
+        "mis"
+      ],
+      [
+        "prism_court",
+        41,
+        "spatial"
+      ],
+      [
+        "prism_court",
+        41,
+        "adaptive"
+      ],
+      [
+        "prism_court",
+        41,
+        "hybrid"
+      ],
+      [
+        "lantern_concourse",
+        41,
+        "ris"
+      ],
+      [
+        "lantern_concourse",
+        41,
+        "spatial"
+      ],
+      [
+        "lantern_concourse",
+        41,
+        "mis"
+      ],
+      [
+        "lantern_concourse",
+        41,
+        "adaptive"
+      ],
+      [
+        "nvidia_cornell",
+        41,
+        "spatial"
+      ],
+      [
+        "nvidia_cornell",
+        41,
+        "adaptive"
+      ],
+      [
+        "nvidia_cornell",
+        41,
+        "mis"
+      ],
+      [
+        "nvidia_cornell",
+        41,
+        "ris"
+      ],
+      [
+        "nvidia_arcade",
+        41,
+        "spatial"
+      ],
+      [
+        "nvidia_arcade",
+        41,
+        "adaptive"
+      ],
+      [
+        "nvidia_arcade",
+        41,
+        "mis"
+      ],
+      [
+        "nvidia_arcade",
+        41,
+        "ris"
+      ],
+      [
+        "nvidia_arcade_cabinet",
+        41,
+        "adaptive"
+      ],
+      [
+        "nvidia_arcade_cabinet",
+        41,
+        "mis"
+      ],
+      [
+        "nvidia_arcade_cabinet",
+        41,
+        "spatial"
+      ],
+      [
+        "nvidia_arcade_cabinet",
+        41,
+        "ris"
+      ],
+      [
+        "lens_atelier",
+        73,
+        "ris"
+      ],
+      [
+        "lens_atelier",
+        73,
+        "hybrid"
+      ],
+      [
+        "lens_atelier",
+        73,
+        "adaptive"
+      ],
+      [
+        "lens_atelier",
+        73,
+        "spatial"
+      ],
+      [
+        "lens_atelier",
+        73,
+        "mis"
+      ],
+      [
+        "prism_court",
+        73,
+        "spatial"
+      ],
+      [
+        "prism_court",
+        73,
+        "adaptive"
+      ],
+      [
+        "prism_court",
+        73,
+        "hybrid"
+      ],
+      [
+        "prism_court",
+        73,
+        "ris"
+      ],
+      [
+        "prism_court",
+        73,
+        "mis"
+      ],
+      [
+        "lantern_concourse",
+        73,
+        "mis"
+      ],
+      [
+        "lantern_concourse",
+        73,
+        "adaptive"
+      ],
+      [
+        "lantern_concourse",
+        73,
+        "ris"
+      ],
+      [
+        "lantern_concourse",
+        73,
+        "spatial"
+      ],
+      [
+        "nvidia_cornell",
+        73,
+        "mis"
+      ],
+      [
+        "nvidia_cornell",
+        73,
+        "ris"
+      ],
+      [
+        "nvidia_cornell",
+        73,
+        "spatial"
+      ],
+      [
+        "nvidia_cornell",
+        73,
+        "adaptive"
+      ],
+      [
+        "nvidia_arcade",
+        73,
+        "mis"
+      ],
+      [
+        "nvidia_arcade",
+        73,
+        "ris"
+      ],
+      [
+        "nvidia_arcade",
+        73,
+        "spatial"
+      ],
+      [
+        "nvidia_arcade",
+        73,
+        "adaptive"
+      ],
+      [
+        "nvidia_arcade_cabinet",
+        73,
+        "spatial"
+      ],
+      [
+        "nvidia_arcade_cabinet",
+        73,
+        "ris"
+      ],
+      [
+        "nvidia_arcade_cabinet",
+        73,
+        "adaptive"
+      ],
+      [
+        "nvidia_arcade_cabinet",
+        73,
+        "mis"
+      ],
+      [
+        "lens_atelier",
+        109,
+        "adaptive"
+      ],
+      [
+        "lens_atelier",
+        109,
+        "spatial"
+      ],
+      [
+        "lens_atelier",
+        109,
+        "mis"
+      ],
+      [
+        "lens_atelier",
+        109,
+        "ris"
+      ],
+      [
+        "lens_atelier",
+        109,
+        "hybrid"
+      ],
+      [
+        "prism_court",
+        109,
+        "hybrid"
+      ],
+      [
+        "prism_court",
+        109,
+        "ris"
+      ],
+      [
+        "prism_court",
+        109,
+        "mis"
+      ],
+      [
+        "prism_court",
+        109,
+        "spatial"
+      ],
+      [
+        "prism_court",
+        109,
+        "adaptive"
+      ],
+      [
+        "lantern_concourse",
+        109,
+        "ris"
+      ],
+      [
+        "lantern_concourse",
+        109,
+        "spatial"
+      ],
+      [
+        "lantern_concourse",
+        109,
+        "mis"
+      ],
+      [
+        "lantern_concourse",
+        109,
+        "adaptive"
+      ],
+      [
+        "nvidia_cornell",
+        109,
+        "spatial"
+      ],
+      [
+        "nvidia_cornell",
+        109,
+        "adaptive"
+      ],
+      [
+        "nvidia_cornell",
+        109,
+        "mis"
+      ],
+      [
+        "nvidia_cornell",
+        109,
+        "ris"
+      ],
+      [
+        "nvidia_arcade",
+        109,
+        "spatial"
+      ],
+      [
+        "nvidia_arcade",
+        109,
+        "adaptive"
+      ],
+      [
+        "nvidia_arcade",
+        109,
+        "mis"
+      ],
+      [
+        "nvidia_arcade",
+        109,
+        "ris"
+      ],
+      [
+        "nvidia_arcade_cabinet",
+        109,
+        "adaptive"
+      ],
+      [
+        "nvidia_arcade_cabinet",
+        109,
+        "mis"
+      ],
+      [
+        "nvidia_arcade_cabinet",
+        109,
+        "spatial"
+      ],
+      [
+        "nvidia_arcade_cabinet",
+        109,
+        "ris"
+      ]
+    ],
+    "scene_sha256": {
+      "lens_atelier": "297cdc4731d7e2488e3522e386504d9b7d91413389ac09db9c88b09907b7e786",
+      "prism_court": "a817a285703ce2eb0c0d03dad237c427ea1a4f903e1c300c3408b085b782f63e",
+      "lantern_concourse": "e4c477eae43729e1775b43982d6989dd0fd0aa711b97c7dda45a3e0c97b1907c",
+      "nvidia_cornell": "af4743f08f5f6d7c620bed50b4bfa6c3f62ce2029b516483fb686ad4c94ba021",
+      "nvidia_arcade": "59ad05ff8043b645be31d4a70875dca6211fcc7040563873f9e7f21e03612a3c",
+      "nvidia_arcade_cabinet": "177268c2016ab12fe2b53c2c54981d0293ec6db61a6f41424195d978a91e30f9"
+    },
+    "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+    "asset_sha256": {
+      "scenes/assets/rtxdi/LICENSE.txt": "e3151c4e72486708e3f1273cb32943467b6f96cd66f3d2f0d89f99b404ef6db9",
+      "scenes/assets/rtxdi/arcade.obj": "c87efce03e612a36f057cc66cec1f9f8614213373792bcfb420fa809cfb4ea72",
+      "scenes/assets/rtxdi/cabinet.ppm": "72c3daf9f40ab385d99cee9c8fb6cd3ede59f1b8c3d1dc0b0badbc56cb72f688",
+      "scenes/assets/rtxdi/chair_blue.ppm": "edc9e1d5ab8bc034ee183e5e52735806548af9bee6f8a3722f9a3688697415f3",
+      "scenes/assets/rtxdi/chair_orange.ppm": "c54da9dae8558ce11df2173e9131b95df7aba21ae9300e3904228bc97e2773de",
+      "scenes/assets/rtxdi/checkertile.ppm": "9823799e9b18349a32fefb7136fed2e4225b04d432d58364566b949997a2576e",
+      "scenes/assets/rtxdi/poster.ppm": "57c51ac3a251685a6e8c6cb8183dfd308a9a07eff95ddcf3b753125903cfedd7",
+      "scenes/assets/rtxdi/wall.ppm": "34bffad1eb6c365789bff02ccf864ac5bf4afa5d29a0201e68b98a1893781ded"
+    }
+  },
+  "metrics": {
+    "linear_rmse": "Unclipped linear RGB, RMS over every channel and pixel.",
+    "display_rmse": "Continuous ACES filmic fit + sRGB channels in [0,1], exposure 0; before 8-bit encoding.",
+    "aggregate": "Arithmetic mean of three per-seed RMSEs. Positive reduction is lower error than MIS.",
+    "roi": "Top-left inclusive to bottom-right exclusive. ROI reference uses independent high-sample cropped MIS.",
+    "budget": "Charged scene loading, BVH, pilot, all donors, photon builds/gathers and rendering. Stopping checked after each full pass. Process time in CSV also includes launch and output writing."
+  },
+  "regions_pixels": {
+    "lens_atelier": [
+      76,
+      70,
+      93,
+      80
+    ],
+    "prism_court": [
+      53,
+      60,
+      65,
+      65
+    ]
+  },
+  "render_s_range": [
+    2.500785059,
+    3.169442896
+  ],
+  "reference_spp": {
+    "lens_atelier": 2048,
+    "prism_court": 2048,
+    "lantern_concourse": 768,
+    "nvidia_cornell": 768,
+    "nvidia_arcade": 768,
+    "nvidia_arcade_cabinet": 768
+  },
+  "methods": [
+    {
+      "scene": "lens_atelier",
+      "method": "adaptive",
+      "n_seeds": 3,
+      "mean_spp": 21.332229166666668,
+      "render_s": 2.551697126,
+      "linear_rmse": 0.06746909822777962,
+      "linear_rmse_min": 0.04387590935330875,
+      "linear_rmse_max": 0.08816615335642732,
+      "display_rmse": 0.03528893605446132,
+      "display_rmse_min": 0.03216570854541252,
+      "display_rmse_max": 0.0379118685516641,
+      "roi_linear_rmse": 0.16757837805474649,
+      "roi_display_rmse": 0.10004448747581544
+    },
+    {
+      "scene": "lens_atelier",
+      "method": "hybrid",
+      "n_seeds": 3,
+      "mean_spp": 19.333333333333332,
+      "render_s": 2.640350887,
+      "linear_rmse": 0.08294020479217648,
+      "linear_rmse_min": 0.05625764037654134,
+      "linear_rmse_max": 0.10396837993722279,
+      "display_rmse": 0.047777208192654415,
+      "display_rmse_min": 0.04231546643036921,
+      "display_rmse_max": 0.05731106315854594,
+      "roi_linear_rmse": 0.345667836493199,
+      "roi_display_rmse": 0.12035565509733155
+    },
+    {
+      "scene": "lens_atelier",
+      "method": "mis",
+      "n_seeds": 3,
+      "mean_spp": 36.666666666666664,
+      "render_s": 2.598354048,
+      "linear_rmse": 0.14918604469094643,
+      "linear_rmse_min": 0.08860706825495314,
+      "linear_rmse_max": 0.2154856781842,
+      "display_rmse": 0.05477243568494711,
+      "display_rmse_min": 0.044745936015254215,
+      "display_rmse_max": 0.06714429825659975,
+      "roi_linear_rmse": 1.2433253523702241,
+      "roi_display_rmse": 0.3468198201039097
+    },
+    {
+      "scene": "lens_atelier",
+      "method": "ris",
+      "n_seeds": 3,
+      "mean_spp": 20.666666666666668,
+      "render_s": 2.5666908643333333,
+      "linear_rmse": 0.1833614960464202,
+      "linear_rmse_min": 0.11483561082501549,
+      "linear_rmse_max": 0.2688693505668849,
+      "display_rmse": 0.059023583957447674,
+      "display_rmse_min": 0.051352723022950554,
+      "display_rmse_max": 0.06922592480857816,
+      "roi_linear_rmse": 1.5998915739397315,
+      "roi_display_rmse": 0.3925728845338013
+    },
+    {
+      "scene": "lens_atelier",
+      "method": "spatial",
+      "n_seeds": 3,
+      "mean_spp": 29,
+      "render_s": 2.5443668306666667,
+      "linear_rmse": 0.14252373938904878,
+      "linear_rmse_min": 0.09545688062537286,
+      "linear_rmse_max": 0.1857534547870651,
+      "display_rmse": 0.053773087268229054,
+      "display_rmse_min": 0.04734771486768771,
+      "display_rmse_max": 0.061445756412811914,
+      "roi_linear_rmse": 1.1668094274554184,
+      "roi_display_rmse": 0.3636093598241507
+    },
+    {
+      "scene": "prism_court",
+      "method": "adaptive",
+      "n_seeds": 3,
+      "mean_spp": 17.001083333333334,
+      "render_s": 2.736496687,
+      "linear_rmse": 0.08806256715815435,
+      "linear_rmse_min": 0.07330088587210506,
+      "linear_rmse_max": 0.10629423450242835,
+      "display_rmse": 0.06491197001597189,
+      "display_rmse_min": 0.05320769701001401,
+      "display_rmse_max": 0.08129865910667784,
+      "roi_linear_rmse": 0.2730865154713155,
+      "roi_display_rmse": 0.14514888994151132
+    },
+    {
+      "scene": "prism_court",
+      "method": "hybrid",
+      "n_seeds": 3,
+      "mean_spp": 25,
+      "render_s": 2.54343227,
+      "linear_rmse": 0.07764908146437355,
+      "linear_rmse_min": 0.04818567685327846,
+      "linear_rmse_max": 0.09819589045648539,
+      "display_rmse": 0.06083151412821015,
+      "display_rmse_min": 0.052304589904092064,
+      "display_rmse_max": 0.07780794996680333,
+      "roi_linear_rmse": 0.24949522974565486,
+      "roi_display_rmse": 0.13691201999420557
+    },
+    {
+      "scene": "prism_court",
+      "method": "mis",
+      "n_seeds": 3,
+      "mean_spp": 34.333333333333336,
+      "render_s": 2.5473083153333334,
+      "linear_rmse": 0.10209522923212565,
+      "linear_rmse_min": 0.08307815621654303,
+      "linear_rmse_max": 0.1271259211545029,
+      "display_rmse": 0.06029521993381089,
+      "display_rmse_min": 0.051775058017315884,
+      "display_rmse_max": 0.07714605088314981,
+      "roi_linear_rmse": 1.1448606233308751,
+      "roi_display_rmse": 0.39428492396863274
+    },
+    {
+      "scene": "prism_court",
+      "method": "ris",
+      "n_seeds": 3,
+      "mean_spp": 22.666666666666668,
+      "render_s": 2.65974095,
+      "linear_rmse": 0.11857728089738842,
+      "linear_rmse_min": 0.09997644352187007,
+      "linear_rmse_max": 0.1364846058849133,
+      "display_rmse": 0.06363538123764527,
+      "display_rmse_min": 0.05794156306372852,
+      "display_rmse_max": 0.07292730819992403,
+      "roi_linear_rmse": 1.0502617966260417,
+      "roi_display_rmse": 0.4170300279495314
+    },
+    {
+      "scene": "prism_court",
+      "method": "spatial",
+      "n_seeds": 3,
+      "mean_spp": 28.333333333333332,
+      "render_s": 2.5742716949999997,
+      "linear_rmse": 0.12217509944075115,
+      "linear_rmse_min": 0.08397159770597311,
+      "linear_rmse_max": 0.19390755058520687,
+      "display_rmse": 0.06290657044171696,
+      "display_rmse_min": 0.048595059974070376,
+      "display_rmse_max": 0.08265522048152328,
+      "roi_linear_rmse": 1.4509631350317687,
+      "roi_display_rmse": 0.4095672807530588
+    },
+    {
+      "scene": "lantern_concourse",
+      "method": "adaptive",
+      "n_seeds": 3,
+      "mean_spp": 8.333333333333334,
+      "render_s": 2.6311054406666665,
+      "linear_rmse": 0.1842371866010497,
+      "linear_rmse_min": 0.1567779572965613,
+      "linear_rmse_max": 0.22396821546536394,
+      "display_rmse": 0.11419640448239161,
+      "display_rmse_min": 0.10654616063148063,
+      "display_rmse_max": 0.1272064869065918,
+      "roi_linear_rmse": null,
+      "roi_display_rmse": null
+    },
+    {
+      "scene": "lantern_concourse",
+      "method": "mis",
+      "n_seeds": 3,
+      "mean_spp": 7,
+      "render_s": 2.672827417666667,
+      "linear_rmse": 0.3191071764157933,
+      "linear_rmse_min": 0.22214348893196695,
+      "linear_rmse_max": 0.5074963236968076,
+      "display_rmse": 0.1687358850519316,
+      "display_rmse_min": 0.14377252024098505,
+      "display_rmse_max": 0.2183276742975633,
+      "roi_linear_rmse": null,
+      "roi_display_rmse": null
+    },
+    {
+      "scene": "lantern_concourse",
+      "method": "ris",
+      "n_seeds": 3,
+      "mean_spp": 9,
+      "render_s": 2.8077495503333334,
+      "linear_rmse": 0.22817713180579322,
+      "linear_rmse_min": 0.1727111280475495,
+      "linear_rmse_max": 0.2923921442927567,
+      "display_rmse": 0.10395436148674436,
+      "display_rmse_min": 0.08840488836076132,
+      "display_rmse_max": 0.11734945099017058,
+      "roi_linear_rmse": null,
+      "roi_display_rmse": null
+    },
+    {
+      "scene": "lantern_concourse",
+      "method": "spatial",
+      "n_seeds": 3,
+      "mean_spp": 6.333333333333333,
+      "render_s": 2.7366999663333336,
+      "linear_rmse": 0.280244260319624,
+      "linear_rmse_min": 0.2087082429258905,
+      "linear_rmse_max": 0.35003741220873275,
+      "display_rmse": 0.1073969038078466,
+      "display_rmse_min": 0.09536245873453318,
+      "display_rmse_max": 0.11703711785508607,
+      "roi_linear_rmse": null,
+      "roi_display_rmse": null
+    },
+    {
+      "scene": "nvidia_cornell",
+      "method": "adaptive",
+      "n_seeds": 3,
+      "mean_spp": 33.332125000000005,
+      "render_s": 2.576412985,
+      "linear_rmse": 0.01174357910501913,
+      "linear_rmse_min": 0.01047811706811492,
+      "linear_rmse_max": 0.013999844551592798,
+      "display_rmse": 0.024523517639978183,
+      "display_rmse_min": 0.022541785092929714,
+      "display_rmse_max": 0.028297616118233556,
+      "roi_linear_rmse": null,
+      "roi_display_rmse": null
+    },
+    {
+      "scene": "nvidia_cornell",
+      "method": "mis",
+      "n_seeds": 3,
+      "mean_spp": 45.333333333333336,
+      "render_s": 2.579147125,
+      "linear_rmse": 0.014580943893855006,
+      "linear_rmse_min": 0.013975418126346777,
+      "linear_rmse_max": 0.014993781869391392,
+      "display_rmse": 0.024282019832586592,
+      "display_rmse_min": 0.023915277510945975,
+      "display_rmse_max": 0.02499387967921822,
+      "roi_linear_rmse": null,
+      "roi_display_rmse": null
+    },
+    {
+      "scene": "nvidia_cornell",
+      "method": "ris",
+      "n_seeds": 3,
+      "mean_spp": 47.333333333333336,
+      "render_s": 2.526233685,
+      "linear_rmse": 0.014880998042272232,
+      "linear_rmse_min": 0.011258985308623857,
+      "linear_rmse_max": 0.020421995910698928,
+      "display_rmse": 0.02534914978247756,
+      "display_rmse_min": 0.02149355606832416,
+      "display_rmse_max": 0.03275804484125842,
+      "roi_linear_rmse": null,
+      "roi_display_rmse": null
+    },
+    {
+      "scene": "nvidia_cornell",
+      "method": "spatial",
+      "n_seeds": 3,
+      "mean_spp": 48.333333333333336,
+      "render_s": 2.5174774220000002,
+      "linear_rmse": 0.013996422359412645,
+      "linear_rmse_min": 0.01093109920836553,
+      "linear_rmse_max": 0.016432885743867684,
+      "display_rmse": 0.024270944484673207,
+      "display_rmse_min": 0.020173637861823437,
+      "display_rmse_max": 0.02913555614843527,
+      "roi_linear_rmse": null,
+      "roi_display_rmse": null
+    },
+    {
+      "scene": "nvidia_arcade",
+      "method": "adaptive",
+      "n_seeds": 3,
+      "mean_spp": 21.666020833333334,
+      "render_s": 2.5498387796666666,
+      "linear_rmse": 0.025276441455795016,
+      "linear_rmse_min": 0.017442513511539127,
+      "linear_rmse_max": 0.030521406161081566,
+      "display_rmse": 0.03349048988483148,
+      "display_rmse_min": 0.023023971374992753,
+      "display_rmse_max": 0.04049964357459141,
+      "roi_linear_rmse": null,
+      "roi_display_rmse": null
+    },
+    {
+      "scene": "nvidia_arcade",
+      "method": "mis",
+      "n_seeds": 3,
+      "mean_spp": 27.333333333333332,
+      "render_s": 2.520465751,
+      "linear_rmse": 0.0516121802307414,
+      "linear_rmse_min": 0.03289587289252644,
+      "linear_rmse_max": 0.07145891816917989,
+      "display_rmse": 0.04947981728848948,
+      "display_rmse_min": 0.03226062116253698,
+      "display_rmse_max": 0.06809164747921699,
+      "roi_linear_rmse": null,
+      "roi_display_rmse": null
+    },
+    {
+      "scene": "nvidia_arcade",
+      "method": "ris",
+      "n_seeds": 3,
+      "mean_spp": 22.333333333333332,
+      "render_s": 2.570854687666667,
+      "linear_rmse": 0.028985359642423464,
+      "linear_rmse_min": 0.020388478473334592,
+      "linear_rmse_max": 0.03449608886378597,
+      "display_rmse": 0.030894997987912693,
+      "display_rmse_min": 0.022135983190362276,
+      "display_rmse_max": 0.03652488494082714,
+      "roi_linear_rmse": null,
+      "roi_display_rmse": null
+    },
+    {
+      "scene": "nvidia_arcade",
+      "method": "spatial",
+      "n_seeds": 3,
+      "mean_spp": 15.666666666666666,
+      "render_s": 2.5725872963333334,
+      "linear_rmse": 0.029394909387247883,
+      "linear_rmse_min": 0.01937605858494512,
+      "linear_rmse_max": 0.035962586567103876,
+      "display_rmse": 0.03307703015590171,
+      "display_rmse_min": 0.0226008357905014,
+      "display_rmse_max": 0.03927290189758457,
+      "roi_linear_rmse": null,
+      "roi_display_rmse": null
+    },
+    {
+      "scene": "nvidia_arcade_cabinet",
+      "method": "adaptive",
+      "n_seeds": 3,
+      "mean_spp": 15.333291666666666,
+      "render_s": 2.766139834666667,
+      "linear_rmse": 0.002074888448870052,
+      "linear_rmse_min": 0.0006335000482508155,
+      "linear_rmse_max": 0.003437078681163926,
+      "display_rmse": 0.004299999781826788,
+      "display_rmse_min": 0.0008931711178700275,
+      "display_rmse_max": 0.007112169311769117,
+      "roi_linear_rmse": null,
+      "roi_display_rmse": null
+    },
+    {
+      "scene": "nvidia_arcade_cabinet",
+      "method": "mis",
+      "n_seeds": 3,
+      "mean_spp": 20,
+      "render_s": 2.5391350306666665,
+      "linear_rmse": 0.0019227286557492907,
+      "linear_rmse_min": 0.0010456119182051975,
+      "linear_rmse_max": 0.002570450229798231,
+      "display_rmse": 0.0033743158170108788,
+      "display_rmse_min": 0.0023217644878612983,
+      "display_rmse_max": 0.004363361018683049,
+      "roi_linear_rmse": null,
+      "roi_display_rmse": null
+    },
+    {
+      "scene": "nvidia_arcade_cabinet",
+      "method": "ris",
+      "n_seeds": 3,
+      "mean_spp": 11,
+      "render_s": 2.711888124333333,
+      "linear_rmse": 0.0024452841532362365,
+      "linear_rmse_min": 0.0017787304616735263,
+      "linear_rmse_max": 0.0033032839921505494,
+      "display_rmse": 0.004413698487388113,
+      "display_rmse_min": 0.003671316716927827,
+      "display_rmse_max": 0.005830001142788757,
+      "roi_linear_rmse": null,
+      "roi_display_rmse": null
+    },
+    {
+      "scene": "nvidia_arcade_cabinet",
+      "method": "spatial",
+      "n_seeds": 3,
+      "mean_spp": 15,
+      "render_s": 2.6275025186666667,
+      "linear_rmse": 0.0022013315891298347,
+      "linear_rmse_min": 0.0010766370954996324,
+      "linear_rmse_max": 0.00286639113961838,
+      "display_rmse": 0.003907061325230936,
+      "display_rmse_min": 0.0022303893437451427,
+      "display_rmse_max": 0.004898504366082203,
+      "roi_linear_rmse": null,
+      "roi_display_rmse": null
+    }
+  ],
+  "comparison": {
+    "lens_atelier": {
+      "best_mean_linear_rmse": "adaptive",
+      "best_mean_display_rmse": "adaptive",
+      "linear_rmse_reduction_vs_mis_percent": 54.77519471238178,
+      "linear_rmse_paired_reductions_percent": [
+        38.54534894399462,
+        50.48260797088715,
+        67.3457500440221
+      ],
+      "display_rmse_reduction_vs_mis_percent": 35.57172396450567,
+      "display_rmse_paired_reductions_percent": [
+        38.64675855820367,
+        20.016800957953983,
+        43.53672681665466
+      ],
+      "roi_linear_rmse_reduction_vs_mis_percent": 86.52175975216126,
+      "roi_linear_rmse_paired_reductions_percent": [
+        82.11366345984798,
+        77.26915282921041,
+        93.05500991978788
+      ],
+      "roi_display_rmse_reduction_vs_mis_percent": 71.15375717401578,
+      "roi_display_rmse_paired_reductions_percent": [
+        75.40868394589056,
+        57.98393685436823,
+        76.35503166699411
+      ]
+    },
+    "prism_court": {
+      "best_mean_linear_rmse": "hybrid",
+      "best_mean_display_rmse": "mis",
+      "linear_rmse_reduction_vs_mis_percent": 13.744679530584502,
+      "linear_rmse_paired_reductions_percent": [
+        11.768761837893383,
+        11.957573552836676,
+        16.386655422348284
+      ],
+      "display_rmse_reduction_vs_mis_percent": -7.656908934454587,
+      "display_rmse_paired_reductions_percent": [
+        -15.905079303019743,
+        -2.767044688233833,
+        -5.38278781089887
+      ],
+      "roi_linear_rmse_reduction_vs_mis_percent": 76.1467457342717,
+      "roi_linear_rmse_paired_reductions_percent": [
+        76.30224242117735,
+        76.68311250315381,
+        75.60831158521812
+      ],
+      "roi_display_rmse_reduction_vs_mis_percent": 63.186801950089624,
+      "roi_display_rmse_paired_reductions_percent": [
+        60.57434094292806,
+        69.4032936835104,
+        59.569751518740375
+      ]
+    },
+    "lantern_concourse": {
+      "best_mean_linear_rmse": "adaptive",
+      "best_mean_display_rmse": "ris",
+      "linear_rmse_reduction_vs_mis_percent": 42.264793706491076,
+      "linear_rmse_paired_reductions_percent": [
+        22.588148827585243,
+        31.14161311459911,
+        55.86801223821893
+      ],
+      "display_rmse_reduction_vs_mis_percent": 32.32239576824719,
+      "display_rmse_paired_reductions_percent": [
+        24.475411999538686,
+        25.8925415977318,
+        41.73597675335493
+      ]
+    },
+    "nvidia_cornell": {
+      "best_mean_linear_rmse": "adaptive",
+      "best_mean_display_rmse": "spatial",
+      "linear_rmse_reduction_vs_mis_percent": 19.459404065272178,
+      "linear_rmse_paired_reductions_percent": [
+        30.116916736629605,
+        5.237623021131565,
+        23.059363246683183
+      ],
+      "display_rmse_reduction_vs_mis_percent": -0.9945540323935464,
+      "display_rmse_paired_reductions_percent": [
+        5.743159022041944,
+        -13.218181736556534,
+        5.0372039929397765
+      ]
+    },
+    "nvidia_arcade": {
+      "best_mean_linear_rmse": "adaptive",
+      "best_mean_display_rmse": "ris",
+      "linear_rmse_reduction_vs_mis_percent": 51.02620865308886,
+      "linear_rmse_paired_reductions_percent": [
+        46.97659013784108,
+        61.005000623165515,
+        39.53972200949553
+      ],
+      "display_rmse_reduction_vs_mis_percent": 32.31484730518115,
+      "display_rmse_paired_reductions_percent": [
+        28.63134513439064,
+        45.73805147512765,
+        15.778715117963527
+      ]
+    },
+    "nvidia_arcade_cabinet": {
+      "best_mean_linear_rmse": "mis",
+      "best_mean_display_rmse": "mis",
+      "linear_rmse_reduction_vs_mis_percent": -7.913742413198932,
+      "linear_rmse_paired_reductions_percent": [
+        39.413463329853386,
+        -33.715044987808284,
+        -0.09120283570205334
+      ],
+      "display_rmse_reduction_vs_mis_percent": -27.433234321140752,
+      "display_rmse_paired_reductions_percent": [
+        61.53050309194903,
+        -62.99749851814267,
+        -42.37674303314669
+      ]
+    }
+  }
+}

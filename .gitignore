@@ -1,0 +1,5 @@
+build/
+renders/
+outputs/
+rtxdi-cache/
+__pycache__/
