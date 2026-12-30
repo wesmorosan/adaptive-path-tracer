@@ -1,8 +1,8 @@
 # Adaptive Path Tracer
 
-**Author:** [Wes Morosan](https://github.com/WesMorosan) · **Built with:** C++17, Python
+`C++17` · `Python` · `MIS` · `RIS` · `Photon mapping`
 
-An offline path tracer that looks at a scene before rendering it. Short pilot passes measure the lighting, choose one of three sampling methods for every image tile, and find the surfaces where light focused by glass and mirrors lands. At equal render time it had a lower error than a fixed method in five of six test scenes, and 86.5% less error on the focused light in Lens atelier.
+An offline path tracer that scouts a scene before rendering it. Short pilot passes measure the lighting, pick one of three sampling methods for each tile and find where caustics land. At equal render time it beat plain MIS on five of six test scenes, with 86.5% less error on the caustic in Lens atelier.
 
 The baseline is a path tracer with power-weighted light sampling and multiple importance sampling (MIS). Both sides use the same geometry, camera, materials, bounce limit and display transform. Error is the root mean square error (RMSE) in linear RGB, measured over the whole frame and over two caustic regions that were chosen before the runs. [Results report](docs/results.pdf)
 
@@ -10,18 +10,22 @@ The baseline is a path tracer with power-weighted light sampling and multiple im
 | --- | --- | --- |
 | ![MIS](docs/lens_atelier-mis-20.webp) | ![Adaptive](docs/lens_atelier-adaptive-20.webp) | ![Routing map](docs/lens_atelier-route-20.webp) |
 
-- **Routing from measured transport.** A pilot evaluates three direct samplers for each tile. A second pilot tests where light focused by glass and mirrors lands.
-- **Sparse and dense lighting.** Six configurations range from a one-panel Cornell box to a hall with 96 fixtures.
-- **Measured results.** Linear HDR films, three seeds per condition, and two independent 65,536-sample references for the caustic regions.
+- A pilot evaluates three direct samplers for each tile. A second pilot tests where light focused by glass and mirrors lands.
+- Six configurations range from a one-panel Cornell box to a hall with 96 fixtures.
+- Results use linear HDR films, three seeds per condition, and two independent 65,536-sample references for the caustic regions.
 
-## Open the project
+## Getting started
 
-1. Clone or download the repository.
-2. Open **Gallery.html** for the finished renders. Select a scene, then **Compare** and drag the divider between conventional MIS and adaptive transport. **Routing map** shows the direct sampler chosen by each tile plus the observed frequency of photon gathering on primary surfaces.
-3. On 64-bit Windows 10/11, double-click **Run_Transport_Lab.cmd** to start the live renderer and open a local browser tab. The viewer uses Python 3 (3.9 or newer recommended). The renderer is compiled on the first start, which needs Visual Studio C++ Build Tools, GCC or Clang. Open **Render**, choose a scene, and click **Start render**. On Linux or macOS run `python3 viewer.py`.
-4. The image updates as passes accumulate. New renders are written to **renders/**. The PNG is display-ready, the PFM preserves scene-linear HDR, and JSON contains timings, sample counts, routing choices, and transport counters. Render the same settings/seed again for the same fixed-pass result.
+```sh
+git clone https://github.com/wesmorosan/adaptive-path-tracer
+cd adaptive-path-tracer
+```
 
-## A short walkthrough
+1. Open **Gallery.html** for the finished renders. Select a scene, then **Compare** and drag the divider between conventional MIS and adaptive transport. **Routing map** shows the direct sampler chosen by each tile plus the observed frequency of photon gathering on primary surfaces.
+2. On 64-bit Windows 10/11, double-click **Run_Transport_Lab.cmd** to start the live renderer and open a local browser tab. The viewer uses Python 3 (3.9 or newer recommended). The renderer is compiled on the first start, which needs Visual Studio C++ Build Tools, GCC or Clang. Open **Render**, choose a scene, and click **Start render**. On Linux or macOS run `python3 viewer.py`.
+3. The image updates as passes accumulate. New renders are written to **renders/**. The PNG is display-ready, the PFM preserves scene-linear HDR, and JSON contains timings, sample counts, routing choices, and transport counters. Render the same settings/seed again for the same fixed-pass result.
+
+## Scenes
 
 - **Lens atelier**. Follow the compact lamp through the glass sphere to the bright patch on the plinth. Switch between the raw beauty and the map. Pink marks diffuse receiver samples where the photon pilot activated. On the glass itself, the path follows reflection or refraction.
 - **Lantern concourse**. Inspect the floor between the benches under 96 fixtures. A single fixed light distribution must cover the whole hall. Local RIS samples multiple candidates and traces one final shadow ray. Spatial reuse imports candidate reservoirs from compatible neighboring surfaces.
@@ -50,9 +54,9 @@ On Linux the binary is `./build/transport`. To compile from source, run `python 
 
 On benchmark seed 41, the same code assigned conventional MIS to 64 of 70 tiles in the one-panel Cornell box. In the relit Arcade it chose local RIS in 51 tiles, spatial reuse in eight, and MIS in eleven. Neither scene emitted caustic photons. In Lens atelier, the independent photon pilot activated 6,844 primary camera samples during the matching trial.
 
-**What the maps show.** Blue denotes MIS, gold denotes local RIS, and teal denotes spatial reuse. These are tile policies. A ray hitting a mirror, glass, sky or emitter takes its corresponding transport path directly. Pink blends into the map in proportion to actual primary photon activations. Deep-bounce activations are counted separately in JSON. Pixel allocation controls the number of camera samples; `spp` is the number of global passes. Inspect `mean_spp`, `min_spp` and `max_spp` for actual counts. `--allocation 0` disables variable allocation, and `--photons 0` disables the photon component for ablations.
+In the routing maps, blue denotes MIS, gold denotes local RIS, and teal denotes spatial reuse. These are tile policies. A ray hitting a mirror, glass, sky or emitter takes its corresponding transport path directly. Pink blends into the map in proportion to actual primary photon activations. Deep-bounce activations are counted separately in JSON. Pixel allocation controls the number of camera samples; `spp` is the number of global passes. Inspect `mean_spp`, `min_spp` and `max_spp` for actual counts. `--allocation 0` disables variable allocation, and `--photons 0` disables the photon component for ablations.
 
-## Study and reproduction
+## Reproducing the results
 
 - **results/benchmark.csv** contains the individual trial measurements. **results/summary.json** summarizes the paired comparisons. The report names the reference noise estimates and the limitations of three seeds per condition.
 - **results/references/** contains the independent HDR reference for each scene, split-reference diagnostics and higher-sample references for the two caustic crops. **results/trial_films.zip** contains the measured trial films.
@@ -82,7 +86,7 @@ python tools/test.py
 
 The tested renderer reduced whole-frame linear RMSE against MIS on five of six configurations. It led the full group of tested methods on four. Fixed MIS with caustic photons led on Prism court, and ordinary MIS led in the cabinet-only Arcade. For the two predefined caustic receiver crops, adaptive reduced error by 86.5% and 76.1% against ordinary MIS. These are three-seed means at one budget.
 
-## Technical scope
+## Known issues
 
 The reservoir implementation uses streaming weighted resampling and one spatial reuse pass over independently constructed reservoirs. Each pool carries its normalization and candidate multiplicity; destination visibility is evaluated on the selected light sample. The renderer targets still images. NVIDIA's complete RTXDI pipeline, temporal reuse and ReSTIR BDPT are outside this implementation. The photon estimator targets one or more successive ideal reflections/refractions from finite lights to diffuse receivers. Finite kernels can blur narrow caustics; rough-glossy caustics, nested dielectric media, participating media and animated light history do not have specialized estimators here.
 
@@ -100,3 +104,7 @@ The Cornell box and Arcade scenes are converted from NVIDIA's [RTXDI-Assets](htt
 4. D. Lin et al. [Generalized Resampled Importance Sampling: Foundations of ReSTIR](https://research.nvidia.com/labs/rtr/publication/lin2022generalized/). SIGGRAPH 2022
 5. H. W. Jensen. *Realistic Image Synthesis Using Photon Mapping*. A K Peters, 2001
 6. E. Heitz. [Sampling the GGX Distribution of Visible Normals](https://jcgt.org/published/0007/04/01/). Journal of Computer Graphics Techniques 7(4), 2018
+
+## License
+
+[MIT](LICENSE) for the code and original scenes. The RTXDI assets in `scenes/assets/rtxdi/` are NVIDIA's, also MIT licensed.
